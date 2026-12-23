@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-transcription-studio"
+version = "0.1.0"
+description = "Offline transcription of desktop audio on Ubuntu (PipeWire / PulseAudio)"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "faster-whisper>=1.1,<2",
+    "av>=11",
+    "gradio>=6,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-timeout>=2.3"]
+
+[project.scripts]
+lts = "local_transcription_studio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+local_transcription_studio = ["ui/*.css"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+timeout = 120
+addopts = "-ra -m 'not pipewire and not players and not models'"
+markers = [
+    "pipewire: needs a running PipeWire session; plays a short quiet tone through the default output",
+    "players: drives real media players (VLC, Chromium-based browser); audible",
+    "models: runs real Whisper inference; needs downloaded models (tiny, small)",
+]

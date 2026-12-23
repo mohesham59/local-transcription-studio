@@ -1,0 +1,26 @@
+[
+  {"id": 0, "type": "PipeWire:Interface:Core", "info": {"props": {}}},
+  {"id": 31, "type": "PipeWire:Interface:Metadata", "props": {"metadata.name": "default"},
+   "metadata": [
+     {"subject": 0, "key": "default.configured.audio.sink", "type": "Spa:String:JSON", "value": {"name": "bluez_output.AA_BB.1"}},
+     {"subject": 0, "key": "default.audio.sink", "type": "Spa:String:JSON", "value": {"name": "alsa_output.pci-0000_05_00.6.analog-stereo"}},
+     {"subject": 0, "key": "default.audio.source", "type": "Spa:String:JSON", "value": "{\"name\":\"alsa_input.pci-0000_05_00.6.analog-stereo\"}"}
+   ]},
+  {"id": 40, "type": "PipeWire:Interface:Node", "info": {"state": "suspended", "props": {
+    "media.class": "Audio/Sink", "node.name": "alsa_output.pci-0000_05_00.6.analog-stereo",
+    "node.description": "Built-in Audio Analog Stereo", "device.api": "alsa", "object.serial": 1127}}},
+  {"id": 41, "type": "PipeWire:Interface:Node", "info": {"state": "running", "props": {
+    "media.class": "Audio/Sink", "node.name": "bluez_output.AA_BB.1",
+    "node.description": "WH-1000XM4", "device.api": "bluez5", "device.form-factor": "headphone"}}},
+  {"id": 54, "type": "PipeWire:Interface:Node", "info": {"state": "suspended", "props": {
+    "media.class": "Audio/Source", "node.name": "alsa_input.pci-0000_05_00.6.analog-stereo",
+    "node.description": "Built-in Audio Analog Stereo", "device.api": "alsa"}}},
+  {"id": 60, "type": "PipeWire:Interface:Node", "info": {"state": "idle", "props": {
+    "media.class": "Audio/Source/Virtual", "node.name": "input.loopback-mic",
+    "node.description": "Loopback Mic", "factory.name": "support.null-audio-sink"}}},
+  {"id": 70, "type": "PipeWire:Interface:Node", "info": {"state": "running", "props": {
+    "media.class": "Stream/Output/Audio", "node.name": "vlc", "application.name": "VLC media player"}}},
+  {"id": 71, "type": "PipeWire:Interface:Node", "info": {"state": "running", "props": {
+    "media.class": "Video/Source", "node.name": "v4l2_input.cam"}}},
+  {"id": 80, "type": "PipeWire:Interface:Port", "info": {"props": {"port.name": "monitor_FL"}}}
+]

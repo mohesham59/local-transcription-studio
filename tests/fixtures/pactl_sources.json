@@ -1,0 +1,13 @@
+[
+  {"index": 0, "name": "alsa_output.pci-0000_05_00.6.analog-stereo.monitor", "description": "Monitor of Built-in Audio Analog Stereo",
+   "driver": "PipeWire", "monitor_of_sink": "alsa_output.pci-0000_05_00.6.analog-stereo",
+   "properties": {"device.class": "monitor"}},
+  {"index": 1, "name": "alsa_input.pci-0000_05_00.6.analog-stereo", "description": "Built-in Audio Analog Stereo",
+   "driver": "PipeWire", "monitor_of_sink": "n/a",
+   "properties": {"device.api": "alsa", "device.class": "sound", "device.form_factor": "internal"}},
+  {"index": 2, "name": "bluez_output.AA_BB.1.monitor", "description": "Monitor of WH-1000XM4",
+   "driver": "PipeWire", "monitor_of_sink": "bluez_output.AA_BB.1",
+   "properties": {"device.class": "monitor"}},
+  {"index": 3, "name": "remapped-echo-cancel", "description": "Echo-Cancel Source",
+   "driver": "module-echo-cancel.c", "monitor_of_sink": null, "properties": {}}
+]

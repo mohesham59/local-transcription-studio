@@ -1,0 +1,55 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+dist/
+
+# Local configuration and secrets (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Personal data: recordings, transcripts, session databases.
+# The app keeps these in ~/.local/share/local-transcription-studio, outside this folder;
+# these rules stop copies placed here from being committed by mistake.
+recordings/
+sessions/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mkv
+*.ogg
+*.opus
+*.flac
+*.webm
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Transcripts of real lectures used for local evaluation (personal, and not ours to publish)
+benchmarks/data/
+
+# Downloaded speech models
+models/
+*.bin
+
+# Test and development output, logs
+build/
+*.log
+logs/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
